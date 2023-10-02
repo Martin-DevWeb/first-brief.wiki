@@ -1,6 +1,4 @@
-# Flowgorithm
-
-## Install
+# Install
 
 Go on `http://www.flowgorithm.org/index.html`
 
@@ -10,10 +8,10 @@ Open the zipp file. You need to extract the files inside.
 
 Then you lauch setup.exe and follow the guide.
 
-## Update
+# Update
 
 You can check the updates on the main page, and in the software itself (in the help menu).
 
-## Configuration
+# Configuration
 
 You can change the langage and colors in the appearance tab.
