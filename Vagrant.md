@@ -7,4 +7,8 @@ Click on the vagrant.msi file.
 
 # Update
 
+To check your version and the latest version available, go in the prompt command and type `vagrant version`.
+
 # Configuration
+
+Nothing to 
