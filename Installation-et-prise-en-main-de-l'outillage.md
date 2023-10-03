@@ -1,0 +1,1 @@
+En tant que développeur d'application, vous utiliserez en permanence un ensemble de logiciels dont vous devrez saisir l'utilité, les limites et être capable de les maintenir en fonctionnement et à jours si nécessaire et tout cela de façon autonome.
