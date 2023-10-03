@@ -14,7 +14,7 @@ Congrats \o/
 
 You can check the updates on the main page (at "site news"), and in the software itself (in the "help" menu).
 
-To check your current version you can click on "About Eclipse IDE" in the "help" menu.
+To check your current version you can click on "About" in the "help" menu.
 
 # Configuration
 
