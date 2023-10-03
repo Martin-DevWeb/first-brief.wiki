@@ -6,6 +6,8 @@ Click on the file "eclipse.exe" to launch the installer and choose the "Eclipse 
 
 You can now wait, make a coffee, take some time for yourself and think about life.
 
+Follow the steps and on you go.
+
 # Update
 
 You can check the updates in the "help" menu.
