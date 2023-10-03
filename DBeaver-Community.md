@@ -8,4 +8,8 @@ Follow the instructions to complete the installation.
 
 # Update
 
+You can click on the tab "check for updates" or click on "about" to check the current version in the "help" menu.
+
 # Configuration
+
+Nothing to report.
