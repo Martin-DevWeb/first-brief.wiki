@@ -7,6 +7,8 @@ When you are on the dashboard, you can download the application.
 
 When the download is complete, you can lauch the .exe file.
 
+You can link your account to your app with your passphrase.
+
 # Update
 
 You can check your version in the preferences button at the bottom left corner of the app or in the "help" menu in the tab "about".
