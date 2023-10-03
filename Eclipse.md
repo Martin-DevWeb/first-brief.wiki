@@ -10,6 +10,8 @@ You can now wait, make a coffee, take some time for yourself and think about lif
 
 You can check the updates in the "help" menu.
 
+To check your current version you can click on "About Eclipse IDE" in the "help" menu.
+
 # Configuration
 
 Nothing to report.
