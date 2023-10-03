@@ -8,7 +8,7 @@ Click on the virtualbox.exe to install.
 // If the install throw an error, it's often the c++ redistributable. You can download it with this link :
 [c++ redistributable 2019](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170)
 
-After installing hte app, you can click on the extension pack file. It launch the app and install the extension.
+After installing the app, you can click on the extension pack file. It launch the app and install the extension.
 
 # Update
 
