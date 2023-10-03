@@ -1,6 +1,6 @@
 # Install
 
-Go on [https://code.visualstudio.com/](https://code.visualstudio.com/)
+Go on [visualstudio.com/](https://code.visualstudio.com/)
 
 # Update
 
