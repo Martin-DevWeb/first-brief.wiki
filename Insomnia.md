@@ -15,5 +15,5 @@ You can find the latest changes and updates to Insomnia in the changelog part of
 
 # Configuration
 
-Nothing to report
+Nothing to report.
 Plugins may be installed.
