@@ -1,6 +1,6 @@
 # Install
 
-Go on `http://www.flowgorithm.org/index.html`
+Go on [flowgorithm](http://www.flowgorithm.org/download/index.html)
 
 Click on the "download" tab. Next you must choose your version and download it.
 
